@@ -181,11 +181,4 @@ Service provider: AT&T
 ## Author
 
 Marvin Evins
-John Hancock College Prep — AP Computer Science Principles
 
-```
-
----
-
-Would you like me to add a small section explaining how to make VS Code automatically detect and use the virtual environment interpreter?
-```
